@@ -28,16 +28,7 @@ int main() {
       }
     }
   }
-  /*for (int i = 1; i <= coordinates.size(); i++) {
-    auto prev = coordinates[i - 1];
-    auto cur = coordinates[i];
-    int length = cur.first - prev.first;
-    if (std::count(coordinates.begin(), coordinates.end(),
-                   {prev.first + length, prev.second}) != 0 &&
-        std::count(coordinates.begin(), coordinates.end(),
-                   {cur.first + length, cur.second}) != 0)
-      squares++;
-  }*/
+
   std::cout << squares << std::endl;
   return 0;
 }
